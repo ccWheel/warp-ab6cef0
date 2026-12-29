@@ -1,0 +1,461 @@
+mixed-port: 7890
+allow-lan: true
+mode: rule
+log-level: info
+ipv6: true
+geo-auto-update: true
+geo-update-interval: 24
+geox-url:
+  mmdb: https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.metadb
+dns:
+  enable: true
+  ipv6: true
+  enhanced-mode: fake-ip
+  nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  fallback:
+  - 1.1.1.1
+  - 8.8.8.8
+proxies:
+- alterId: 0
+  cipher: auto
+  port: 11371
+  server: 157.254.25.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🇭🇰 香港-01
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+  name: 🇸🇬 新加坡-01
+  udp: true
+- cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.209.236.2
+  type: ss
+  name: 🇯🇵 日本-01
+  udp: true
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+  name: 🇸🇬 新加坡-02
+  udp: true
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  type: ss
+  name: 🇸🇬 新加坡-03
+  udp: true
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+  name: 🇭🇰 香港-02
+  udp: true
+- port: 443
+  server: 154.26.138.248
+  skip-cert-verify: true
+  tls: true
+  type: http
+  x-toolall-mihomo: true
+  name: 🇸🇬 新加坡-04
+- port: 443
+  server: 154.26.139.23
+  skip-cert-verify: true
+  sni: 154.26.139.23
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-05
+- port: 443
+  server: 154.26.138.186
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-06
+- port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  x-toolall-mihomo: true
+  name: 🇸🇬 新加坡-07
+- port: 443
+  server: 154.26.138.253
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-08
+- port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-09
+- port: 443
+  server: 154.26.138.240
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-10
+- port: 443
+  server: 154.26.138.229
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-11
+- port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-12
+- port: 443
+  server: 185.250.38.135
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-13
+- port: 443
+  server: 154.26.138.78
+  skip-cert-verify: true
+  sni: 154.26.138.78
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-14
+- server: 154.26.138.244
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+  name: 🇸🇬 新加坡-15
+- type: socks5
+  server: 2.26.204.46
+  port: 31003
+  username: socks
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  name: 🇭🇰 香港-03
+  udp: true
+- port: 443
+  server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-16
+- port: 443
+  server: 154.26.138.233
+  skip-cert-verify: true
+  sni: 154.26.138.233
+  tls: true
+  type: http
+  name: 🇸🇬 新加坡-17
+- password: c0a34a
+  port: 62000
+  server: 66.80.2.252
+  type: socks5
+  username: usereb7d
+  name: 🇸🇬 新加坡-18
+  udp: true
+- port: 443
+  server: 154.26.139.29
+  skip-cert-verify: true
+  tls: true
+  type: http
+  x-toolall-mihomo: true
+  name: 🇸🇬 新加坡-19
+- port: 1080
+  server: 183.106.215.208
+  type: socks5
+  name: 🇰🇷 韩国-01
+  udp: true
+- password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  name: 🇯🇵 日本-02
+- port: 443
+  server: 194.233.73.140
+  skip-cert-verify: true
+  tls: true
+  type: http
+  x-toolall-mihomo: true
+  name: 🇸🇬 新加坡-20
+- port: 443
+  server: 154.26.139.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  x-toolall-mihomo: true
+  name: 🇸🇬 新加坡-21
+- cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.211.130.59
+  type: ss
+  name: 🇯🇵 日本-03
+  udp: true
+- cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.9.154
+  type: ss
+  name: 🇯🇵 日本-04
+  udp: true
+- port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  x-toolall-mihomo: true
+  name: 🇸🇬 新加坡-22
+- server: 8.217.1.203
+  port: 8443
+  type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+  name: 🇭🇰 香港-04
+- cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.209.253.213
+  type: ss
+  name: 🇯🇵 日本-05
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+  server: 213.110.70.181
+  servername: addons.mozilla.org
+  tls: true
+  type: vless
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  x-toolall-mihomo: true
+  name: 🇭🇰 香港-05
+  udp: true
+- password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  username: paZFN3JA
+  name: 🇯🇵 日本-06
+  udp: true
+- alterId: 0
+  cipher: auto
+  port: 1270
+  server: 157.254.25.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 🇭🇰 香港-06
+- cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.6.223
+  type: ss
+  name: 🇯🇵 日本-07
+  udp: true
+- cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.15.30
+  type: ss
+  name: 🇯🇵 日本-08
+  udp: true
+- network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
+  name: 🇰🇷 韩国-02
+  udp: true
+- password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+  name: 🇯🇵 日本-09
+  udp: true
+- cipher: aes-256-gcm
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+  name: 🇯🇵 日本-10
+  udp: true
+- name: WARP-日本中转
+  type: wireguard
+  server: 162.159.192.1
+  port: 2408
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8641:a6a9:f03c:22c5:1b99
+  private-key: sC2TZdlj7Si3JeEKVe43u+Z/cz1+FJSLL5rN7NS+j1E=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved: &id001
+  - 202
+  - 102
+  - 81
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+  dialer-proxy: 日本中转
+- name: WARP-1
+  type: wireguard
+  server: 162.159.192.214
+  port: 2408
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8641:a6a9:f03c:22c5:1b99
+  private-key: sC2TZdlj7Si3JeEKVe43u+Z/cz1+FJSLL5rN7NS+j1E=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved: *id001
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+- name: WARP-2
+  type: wireguard
+  server: 162.159.193.1
+  port: 2408
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8641:a6a9:f03c:22c5:1b99
+  private-key: sC2TZdlj7Si3JeEKVe43u+Z/cz1+FJSLL5rN7NS+j1E=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved: *id001
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+- name: WARP-3
+  type: wireguard
+  server: 162.159.195.1
+  port: 2408
+  ip: 172.16.0.2
+  ipv6: 2606:4700:110:8641:a6a9:f03c:22c5:1b99
+  private-key: sC2TZdlj7Si3JeEKVe43u+Z/cz1+FJSLL5rN7NS+j1E=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved: *id001
+  udp: true
+  mtu: 1280
+  remote-dns-resolve: true
+  dns:
+  - 1.1.1.1
+  - 8.8.8.8
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - 亚洲自动
+  - WARP组
+  - DIRECT
+- name: 亚洲自动
+  type: url-test
+  proxies:
+  - 🇭🇰 香港-01
+  - 🇸🇬 新加坡-01
+  - 🇯🇵 日本-01
+  - 🇸🇬 新加坡-02
+  - 🇸🇬 新加坡-03
+  - 🇭🇰 香港-02
+  - 🇸🇬 新加坡-04
+  - 🇸🇬 新加坡-05
+  - 🇸🇬 新加坡-06
+  - 🇸🇬 新加坡-07
+  - 🇸🇬 新加坡-08
+  - 🇸🇬 新加坡-09
+  - 🇸🇬 新加坡-10
+  - 🇸🇬 新加坡-11
+  - 🇸🇬 新加坡-12
+  - 🇸🇬 新加坡-13
+  - 🇸🇬 新加坡-14
+  - 🇸🇬 新加坡-15
+  - 🇭🇰 香港-03
+  - 🇸🇬 新加坡-16
+  - 🇸🇬 新加坡-17
+  - 🇸🇬 新加坡-18
+  - 🇸🇬 新加坡-19
+  - 🇰🇷 韩国-01
+  - 🇯🇵 日本-02
+  - 🇸🇬 新加坡-20
+  - 🇸🇬 新加坡-21
+  - 🇯🇵 日本-03
+  - 🇯🇵 日本-04
+  - 🇸🇬 新加坡-22
+  - 🇭🇰 香港-04
+  - 🇯🇵 日本-05
+  - 🇭🇰 香港-05
+  - 🇯🇵 日本-06
+  - 🇭🇰 香港-06
+  - 🇯🇵 日本-07
+  - 🇯🇵 日本-08
+  - 🇰🇷 韩国-02
+  - 🇯🇵 日本-09
+  - 🇯🇵 日本-10
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+- name: 日本中转
+  type: fallback
+  proxies:
+  - 🇯🇵 日本-01
+  - 🇯🇵 日本-03
+  - 🇯🇵 日本-04
+  - 🇯🇵 日本-05
+  - 🇯🇵 日本-06
+  - 🇯🇵 日本-07
+  - 🇯🇵 日本-08
+  - 🇯🇵 日本-09
+  - 🇯🇵 日本-10
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  lazy: true
+- name: WARP组
+  type: fallback
+  proxies:
+  - WARP-日本中转
+  - WARP-1
+  - WARP-2
+  - WARP-3
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  lazy: true
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,🚀 节点选择
